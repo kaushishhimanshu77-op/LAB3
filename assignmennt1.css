@@ -1,0 +1,370 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fb;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* Navigation bar */
+
+.navbar {
+    background-color: #0b1220;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+.logo {
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.links {
+    display: flex;
+    gap: 22px;
+}
+
+.links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.links a:hover {
+    color: #55e6a5;
+}
+
+/* Home page hero */
+
+.hero {
+    background-color: #0b1220;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.small-heading {
+    color: #55e6a5;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+
+.hero h1 span,
+.page-heading h1 span {
+    color: #55e6a5;
+}
+
+.hero h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #c5cbd5;
+    max-width: 600px;
+    margin: 0 auto 25px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #55e6a5;
+    color: #0b1220;
+    padding: 12px 22px;
+    margin: 5px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.button:hover {
+    background-color: #35cc88;
+}
+
+.button-dark {
+    background-color: transparent;
+    color: white;
+    border: 1px solid #ffffff;
+}
+
+/* Page headings */
+
+.page-heading {
+    background-color: #0b1220;
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.page-heading h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.page-heading p:last-child {
+    color: #c5cbd5;
+}
+
+/* General sections */
+
+.section {
+    padding: 60px 7%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.section-intro {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.card {
+    background-color: white;
+    padding: 28px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+    flex: 1;
+    min-width: 220px;
+    max-width: 350px;
+    text-align: left;
+}
+
+.card h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #666;
+    margin-bottom: 12px;
+}
+
+.card a {
+    color: #167a53;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.card a:hover {
+    text-decoration: underline;
+}
+
+/* About page */
+
+.about-section {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    padding: 65px 7%;
+}
+
+.about-text {
+    flex: 2;
+}
+
+.about-text h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.about-text p {
+    color: #555;
+    margin-bottom: 18px;
+}
+
+.facts-card {
+    flex: 1;
+}
+
+.facts-card h2 {
+    font-size: 23px;
+    margin-bottom: 18px;
+}
+
+.facts-card strong {
+    color: #222;
+}
+
+/* Skills page */
+
+.progress {
+    background-color: #e5e7eb;
+    height: 9px;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 18px;
+}
+
+.progress-fill {
+    background-color: #55e6a5;
+    height: 100%;
+    border-radius: 10px;
+}
+
+.html-fill {
+    width: 80%;
+}
+
+.css-fill {
+    width: 65%;
+}
+
+.flex-fill {
+    width: 60%;
+}
+
+.problem-fill {
+    width: 55%;
+}
+
+.card .percentage {
+    text-align: right;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+/* Projects page */
+
+.project-type {
+    color: #167a53 !important;
+    font-weight: bold;
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+/* Achievements page */
+
+.achievement-list {
+    max-width: 750px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.achievement {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    text-align: left;
+}
+
+.dot {
+    background-color: black;
+    width: 12px;
+    height: 12px;
+    min-width: 12px;
+    border-radius: 50%;
+    margin-top: 35px;
+}
+
+.achievement .card {
+    max-width: none;
+    width: 100%;
+}
+
+.achievement-date {
+    color: #167a53 !important;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* Footer */
+
+.footer {
+    background-color: #0b1220;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.footer h3 {
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.footer p {
+    color: #c5cbd5;
+    margin-bottom: 8px;
+}
+
+.footer a {
+    display: inline-block;
+    color: #55e6a5;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+/* Smaller screens */
+
+@media (max-width: 750px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero h2 {
+        font-size: 20px;
+    }
+
+    .about-section {
+        flex-direction: column;
+    }
+
+    .card-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .page-heading h1 {
+        font-size: 34px;
+    }
+}
